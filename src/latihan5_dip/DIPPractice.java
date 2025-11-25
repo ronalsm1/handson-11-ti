@@ -135,8 +135,8 @@ public class DIPPractice {
 
         paypalPaymentService.processPayment("4532-9876-5432-1098", 250000.0, "buyer@example.com");
 
-        System.out.println("\n" + "=".repeat(70));
-        System.out.println("\n--- Setup 3: Testing with Mock (for Unit Testing) ---");
+        // System.out.println("\n" + "=".repeat(70));
+        // System.out.println("\n--- Setup 3: Testing with Mock (for Unit Testing) ---");
 
         // Untuk unit testing, bisa inject mock objects
         // PaymentService mockService = new PaymentService(
